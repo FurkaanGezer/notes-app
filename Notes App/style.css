@@ -1,0 +1,114 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 120px 20px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  background: #f4f4f4;
+  font-family: Arial, sans-serif;
+}
+
+
+#btnAdd {
+  position: fixed;
+  top: 30px;
+  right: 30px;
+  width: 180px;
+  height: 70px;
+  font-size: 28px;
+  background: green;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 5px 5px 10px rgba(0,0,0,.4);
+}
+
+#btnAdd:active {
+  transform: scale(0.97);
+}
+
+
+.notes {
+  width: 400px;
+  height: 400px;
+  background: white;
+  border-radius: 20px;
+  padding: 15px;
+  box-shadow: 4px 4px 10px rgba(0,0,0,.4);
+}
+
+.note {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+
+.tools {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #ccc;
+}
+
+.toolsBtn {
+  width: 80px;
+  height: 32px;
+  font-size: 16px;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.editBtn {
+  background: skyblue;
+}
+
+.deleteBtn {
+  background: orange;
+}
+
+.toolsBtn:active {
+  transform: scale(0.95);
+}
+
+
+textarea,
+.main {
+  flex: 1;
+  margin-top: 10px;
+  padding: 15px;
+  font-size: 15px;
+  border: none;
+  outline: none;
+  resize: none;
+
+}
+
+
+.main{
+    opacity: 0.5;
+
+  overflow: auto;              /* TAŞANI İÇERİDE TUT */
+  word-wrap: break-word;       /* ESKİ TARAYICILAR */
+  overflow-wrap: break-word;   /* MODERN TARAYICILAR */
+  white-space: pre-wrap;       /* ENTER + BOŞLUK KORUNUR */
+
+}
+
+
+/* HIDDEN */
+.hidden {
+  display: none;
+}
